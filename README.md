@@ -13,7 +13,14 @@ test
 
 ## Git Synchronization
 
+
 - Local to remote: git push
 - Remote to local: git pull
 - Secure authentication: SSH
 
+## Git Branching Strategy
+
+- main: stable version
+- develop: development version
+- feature: new functionality
+- hotfix: urgent production fixes
