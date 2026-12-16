@@ -11,4 +11,9 @@ test
 - Kubernetes (Coming soon)
 - CI/CD (Coming soon)
 
+## Git Synchronization
+
+- Local to remote: git push
+- Remote to local: git pull
+- Secure authentication: SSH
 
